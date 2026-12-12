@@ -3,7 +3,7 @@
 A responsive personal portfolio website that introduces me, my skills and my projects. It is the home for all the projects I build as I grow as a software developer.
 
 ## Live Demo
-Coming soon (link will be added after publishing)
+[View the live website](https://shifashaikhayub.github.io/Portfolio-Website/)
 
 ## Screenshot
 ![Portfolio screenshot](screenshot.png)
